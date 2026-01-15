@@ -1,0 +1,52 @@
+*{
+    font-family: Helvetica ;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    text-align: center;
+    color: #fff;
+    font-size: 2rem;
+    padding: 2rem;
+    background-color: #222;
+}
+
+.container {
+    width: 70vw;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container p{
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 1rem;
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+img.lazy {
+  opacity: 0;
+}
